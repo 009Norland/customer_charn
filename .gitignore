@@ -1,0 +1,8 @@
+# Ignore environment file
+.env
+
+# Ignore database file
+*.db
+
+# Ignore raw CSVs if sensitive
+data/*.csv
